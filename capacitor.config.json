@@ -1,0 +1,8 @@
+{
+  "appId": "com.drumwell.gignotes",
+  "appName": "GigNotes",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
