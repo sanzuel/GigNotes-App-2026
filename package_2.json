@@ -1,0 +1,14 @@
+{
+  "name": "drumwell-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:apk": "npx cap sync android && cd android && ./gradlew assembleDebug",
+    "serve": "npx serve www"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "latest",
+    "@capacitor/core": "latest",
+    "@capacitor/android": "latest"
+  }
+}

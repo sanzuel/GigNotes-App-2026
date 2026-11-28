@@ -1,0 +1,11 @@
+{
+  "appId": "com.drumwell.app",
+  "appName": "Drumwell App",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
